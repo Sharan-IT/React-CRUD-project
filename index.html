@@ -1,142 +1,43 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <title>3 Page React Project</title>
+  <head>
+    <meta charset="utf-8" />
+    <link rel="icon" href="%PUBLIC_URL%/favicon.ico" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#000000" />
+    <meta
+      name="description"
+      content="Web site created using create-react-app"
+    />
+    <link rel="apple-touch-icon" href="%PUBLIC_URL%/logo192.png" />
+    <!--
+      manifest.json provides metadata used when your web app is installed on a
+      user's mobile device or desktop. See https://developers.google.com/web/fundamentals/web-app-manifest/
+    -->
+    <link rel="manifest" href="%PUBLIC_URL%/manifest.json" />
+    <!--
+      Notice the use of %PUBLIC_URL% in the tags above.
+      It will be replaced with the URL of the `public` folder during the build.
+      Only files inside the `public` folder can be referenced from the HTML.
 
-  <!-- React CDN -->
-  <script src="https://unpkg.com/react@18/umd/react.development.js" crossorigin></script>
-  <script src="https://unpkg.com/react-dom@18/umd/react-dom.development.js" crossorigin></script>
-  <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+      Unlike "/favicon.ico" or "favicon.ico", "%PUBLIC_URL%/favicon.ico" will
+      work correctly both with client-side routing and a non-root public URL.
+      Learn how to configure a non-root public URL by running `npm run build`.
+    -->
+    <title>React App</title>
+  </head>
+  <body>
+    <noscript>You need to enable JavaScript to run this app.</noscript>
+    <div id="root"></div>
+    <!--
+      This HTML file is a template.
+      If you open it directly in the browser, you will see an empty page.
 
-  <!-- CSS Styling -->
-  <style>
-    body {
-      margin: 0;
-      font-family: Arial, sans-serif;
-      background: linear-gradient(135deg, #667eea, #764ba2);
-      min-height: 100vh;
-    }
+      You can add webfonts, meta tags, or analytics to this file.
+      The build step will place the bundled scripts into the <body> tag.
 
-    .container {
-      width: 360px;
-      margin: 80px auto;
-      background: white;
-      padding: 25px;
-      border-radius: 10px;
-      text-align: center;
-      box-shadow: 0 0 15px rgba(0,0,0,0.2);
-    }
-
-    .logo {
-      font-size: 40px;
-      margin-bottom: 10px;
-    }
-
-    h2 {
-      color: #333;
-      margin-bottom: 20px;
-    }
-
-    input {
-      width: 100%;
-      padding: 10px;
-      margin-bottom: 15px;
-      border-radius: 5px;
-      border: 1px solid #ccc;
-      font-size: 14px;
-    }
-
-    button {
-      width: 100%;
-      padding: 10px;
-      background: #667eea;
-      color: white;
-      border: none;
-      border-radius: 5px;
-      font-size: 16px;
-      cursor: pointer;
-    }
-
-    button:hover {
-      background: #5a67d8;
-    }
-
-    .thankyou {
-      font-size: 22px;
-      color: #444;
-    }
-
-    .emojis {
-      font-size: 40px;
-      margin-top: 15px;
-    }
-  </style>
-</head>
-
-<body>
-  <div id="root"></div>
-
-  <!-- React Code -->
-  <script type="text/babel">
-
-    function App() {
-      const [page, setPage] = React.useState("login");
-
-      return (
-        <>
-          {page === "login" && <Login onNext={() => setPage("details")} />}
-          {page === "details" && <Details onNext={() => setPage("thankyou")} />}
-          {page === "thankyou" && <ThankYou />}
-        </>
-      );
-    }
-
-    // 1️⃣ Login Page
-    function Login({ onNext }) {
-      return (
-        <div className="container">
-          <div className="logo">🔐</div>
-          <h2>Login</h2>
-          <input type="text" placeholder="Username" />
-          <input type="password" placeholder="Password" />
-          <button onClick={onNext}>Login</button>
-        </div>
-      );
-    }
-
-    // 2️⃣ Details Page
-    function Details({ onNext }) {
-      return (
-        <div className="container">
-          <div className="logo">📝</div>
-          <h2>User Details</h2>
-          <input type="text" placeholder="Full Name" />
-          <input type="number" placeholder="Age" />
-          <input type="text" placeholder="Address" />
-          <input type="text" placeholder="Contact Number" />
-          <button onClick={onNext}>Submit</button>
-        </div>
-      );
-    }
-
-    // 3️⃣ Thank You Page
-    function ThankYou() {
-      return (
-        <div className="container">
-          <div className="logo">🎉</div>
-          <h2>Thank You!</h2>
-          <p className="thankyou">
-            Your details have been submitted successfully.
-          </p>
-          <div className="emojis">😊❤️✨🎊</div>
-        </div>
-      );
-    }
-
-    const root = ReactDOM.createRoot(document.getElementById("root"));
-    root.render(<App />);
-
-  </script>
-</body>
+      To begin the development, run `npm start` or `yarn start`.
+      To create a production bundle, use `npm run build` or `yarn build`.
+    -->
+  </body>
 </html>
